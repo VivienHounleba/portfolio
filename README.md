@@ -16,7 +16,8 @@ I build practical projects and document my learning journey here.
 
 ## 🧪 Projects
 
-*Projects will be added here as I progress in my learning.*
+- Cybersecurity exercises from TryHackMe:
+  - [TryHackMe Exercises Repository](https://github.com/VivienHounleba/tryhackme-exercises)
 
 ---
 
