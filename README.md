@@ -1,6 +1,6 @@
 # 👋 Portfolio – Vivien
 
-Self-taught backend developer | Cybersecurity learner | Learning penetration testing
+Self-taught backend developer | Cybersecurity learner | Learning penetration testing | Learning AI
 
 I build practical projects and document my learning journey here.
 
@@ -8,9 +8,9 @@ I build practical projects and document my learning journey here.
 
 ## ⚙️ Skills (currently learning)
 
-- Backend development: Django, DRF (basics)
+- Backend development: Django, DRF 
 - Cybersecurity: Linux commands (basics)
-- Programming: Python (small scripts)
+- Programming: Python
 
 ---
 
@@ -18,6 +18,8 @@ I build practical projects and document my learning journey here.
 
 - Cybersecurity exercises from TryHackMe:
   - [TryHackMe Exercises Repository](https://github.com/VivienHounleba/tryhackme-exercises)
+- AMD Developer Hackathon:
+  - (comming soon)
 
 ---
 
